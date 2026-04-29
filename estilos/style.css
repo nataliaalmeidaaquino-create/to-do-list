@@ -1,0 +1,223 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background:#db90e5;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+  color: white;
+}
+
+h1{
+  font-size: 40px;
+  background-color: #be7eda;
+}
+
+.container {
+  width: 90%;
+  max-width: 520px;
+  background: rgba(144, 71, 153, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 10px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+.info {
+  font-size: 14px;
+}
+
+.linha {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.linha input[type="text"] {
+  flex: 2;
+  min-width: 0;
+  padding: 12px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  text-align: center;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.linha input{
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  text-align: center;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.linha select {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  text-align: center;
+  font-size: 15px;
+  background: #ffffff;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: 0.2s;
+}
+
+.linha select:hover {
+  transform: scale(1.03);
+}
+
+.linha button {
+  flex: 0 0 auto;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 50px;
+  background: #f04ccd;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+
+ul {
+  width: 100%;
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background:#ba6cdc;
+  margin: 6px 0;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+.orcamento {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 50px;
+  background: #80268e;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* 📱 CELULAR */
+@media (max-width: 480px){
+
+  .linha{
+    display: flex;
+    gap: 10px;
+  }
+
+  .linha input[type="text"]{
+    width: 100%;
+    font-size: 18px;
+    padding: 14px;
+  }
+
+  .linha input{
+    width: 80px;
+    font-size: 18px;
+    padding: 14px;
+  }
+
+  .linha select{
+    width: 120px;
+    font-size: 18px;
+    padding: 14px;
+  }
+
+  .linha button{
+    width: 60px;
+    font-size: 18px;
+    padding: 14px;
+  }
+
+}
+
+
+/* 📲 TABLET */
+@media (min-width: 481px) and (max-width: 1024px){
+
+  .container{
+    max-width: 900px;
+    width: 95%;
+  }
+
+  .linha{
+    flex-wrap: wrap;
+  }
+
+  .linha input[type="text"]{
+    width: 100%;
+    font-size: 22px;
+    padding: 14px;
+  }
+
+  .linha input{
+    flex: 1;
+    font-size: 20px;
+    padding: 14px;
+  }
+
+  .linha select{
+    flex: 1;
+    font-size: 20px;
+    padding: 14px;
+  }
+
+  .linha button{
+    width: 100%;
+    font-size: 22px;
+    padding: 14px;
+  }
+
+  li{
+    font-size: 20px;
+  }
+}
+
+
+li button{
+  background: #ab4ac3;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding:  14px;
+  font-size: 14px;
+  font-weight: bold;
+}
+

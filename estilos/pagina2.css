@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background:#cf7ddc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  color: white;
+}
+
+h1{
+  font-size: 30px;
+  background-color: #a975c3;
+}
+
+.card {
+  width: 90%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 20px 0;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.subtitulo {
+  text-align: left;
+  font-size: 13px;
+  opacity: 0.9;
+  margin-bottom: 15px;
+}
+
+#listaResumo {
+  width: 100%;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background: rgba(186, 66, 199, 0.2);
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.total {
+  margin-top: 25px;
+  padding: 30px 15px;
+  background: rgba(166, 85, 212, 0.25);
+  border-radius: 15px;
+}
+
+.total span {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+#valorTotal {
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #7e32a3;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #622182;
+}
+
+/* 📱 CELULAR */
+@media (max-width: 480px){
+
+  .card{
+    width: 95%;
+    max-width: 100%;
+    padding: 25px;
+  }
+
+  h1{
+    font-size: 28px;
+  }
+
+  .subtitulo{
+    font-size: 15px;
+  }
+
+  .item{
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .total span{
+    font-size: 16px;
+  }
+
+  #valorTotal{
+    font-size: 36px;
+  }
+
+  button{
+    font-size: 18px;
+    padding: 16px;
+  }
+}
+
+/* 📲 TABLET */
+@media (min-width: 481px) and (max-width: 1024px){
+
+  .card{
+    max-width: 700px;
+    width: 95%;
+    padding: 35px;
+  }
+
+  h1{
+    font-size: 32px;
+  }
+
+  .subtitulo{
+    font-size: 16px;
+  }
+
+  .item{
+    font-size: 18px;
+    padding: 16px;
+  }
+
+  .total span{
+    font-size: 18px;
+  }
+
+  #valorTotal{
+    font-size: 40px;
+  }
+
+  button{
+    font-size: 20px;
+    padding: 18px;
+  }
+}

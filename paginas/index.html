@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do Orçamento</title>
+  <link rel="stylesheet" href="../estilos/style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>To-Do List ✨</h1>
+
+    <p class="info">
+      💰 Defina o valor por hora
+    </p>
+
+    <div class="linha">
+
+      <input type="text" id="tarefa" placeholder="Nome da tarefa">
+
+      <input type="number" id="horas" placeholder="Horas">
+
+      <input type="number" id="valorHora" placeholder="Valor/hora">
+
+      <select id="urgencia">
+        <option value="normal">🟢 Sem urgência</option>
+        <option value="urgente">🟡 Urgência</option>
+        <option value="muito">🔴 Muita urgência</option>
+      </select>
+
+      <button onclick="adicionarTarefa()">➕</button>
+
+    </div>
+
+    <h3>📋 Lista de tarefas</h3>
+
+ 
+    <ul id="lista">
+    </ul>
+
+    <button class="orcamento" onclick="irParaOrcamento()">
+      Gerar Orçamento
+    </button>
+
+  </div>
+
+  <script src="../java/java.js"></script>
+
+</body>
+</html>
